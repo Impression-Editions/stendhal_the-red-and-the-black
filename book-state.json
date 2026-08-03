@@ -1,4 +1,11 @@
 {
+  "bios": {
+    "stendhal": {
+      "bio": "Stendhal (1783–1842) was a seminal French writer whose profound influence on the development of the modern novel remains unparalleled. Best known for his masterpieces The Red and the Black and The Charterhouse of Parma, he is celebrated as a pioneer of literary realism. His work is distinguished by an acute, clinical analysis of human psychology, a trait that earned him recognition as a first-rate psychologist long before the formal discipline was established.\n\nBeyond his fiction, Stendhal explored the complexities of human emotion in his treatise De l'amour, where he introduced the concept of \"crystallization\" to describe the transformative power of passionate love. Though his analytical approach to character—often referred to as \"Beylism\"—was ahead of its time, his legacy has only grown in the centuries since his death. Today, he is remembered as a visionary whose sharp observations of society and the inner life continue to resonate with readers worldwide.",
+      "wiki": "Stendhal",
+      "portrait_filename": "author-portrait.jpg"
+    }
+  },
   "classifications": {
     "the red and the black": {
       "heading": "THE RED AND THE BLACK",
@@ -6,14 +13,6 @@
     },
     "a chronicle of 1830": {
       "heading": "A Chronicle of 1830",
-      "type": "blank"
-    },
-    "by": {
-      "heading": "BY",
-      "type": "blank"
-    },
-    "stendhal": {
-      "heading": "STENDHAL",
       "type": "blank"
     },
     "late scholar corpus christi college, oxford": {
@@ -40,464 +39,232 @@
       "heading": "CHAPTER I",
       "type": "chapter"
     },
-    "a small town": {
-      "heading": "A SMALL TOWN",
-      "type": "chapter"
-    },
     "chapter ii": {
       "heading": "CHAPTER II",
-      "type": "chapter"
-    },
-    "a mayor": {
-      "heading": "A MAYOR",
       "type": "chapter"
     },
     "chapter iii": {
       "heading": "CHAPTER III",
       "type": "chapter"
     },
-    "the poor fund": {
-      "heading": "THE POOR FUND",
-      "type": "chapter"
-    },
     "chapter iv": {
       "heading": "CHAPTER IV",
-      "type": "chapter"
-    },
-    "a father and a son": {
-      "heading": "A FATHER AND A SON",
       "type": "chapter"
     },
     "chapter v": {
       "heading": "CHAPTER V",
       "type": "chapter"
     },
-    "a negotiation": {
-      "heading": "A NEGOTIATION",
-      "type": "chapter"
-    },
     "chapter vi": {
       "heading": "CHAPTER VI",
-      "type": "chapter"
-    },
-    "ennui": {
-      "heading": "ENNUI",
       "type": "chapter"
     },
     "chapter vii": {
       "heading": "CHAPTER VII",
       "type": "chapter"
     },
-    "the elective affinities": {
-      "heading": "THE ELECTIVE AFFINITIES",
-      "type": "chapter"
-    },
     "chapter viii": {
       "heading": "CHAPTER VIII",
-      "type": "chapter"
-    },
-    "little episodes": {
-      "heading": "LITTLE EPISODES",
       "type": "chapter"
     },
     "chapter ix": {
       "heading": "CHAPTER IX",
       "type": "chapter"
     },
-    "an evening in the country": {
-      "heading": "AN EVENING IN THE COUNTRY",
-      "type": "chapter"
-    },
     "chapter x": {
       "heading": "CHAPTER X",
-      "type": "chapter"
-    },
-    "a great heart and a small fortune": {
-      "heading": "A GREAT HEART AND A SMALL FORTUNE",
       "type": "chapter"
     },
     "chapter xi": {
       "heading": "CHAPTER XI",
       "type": "chapter"
     },
-    "an evening": {
-      "heading": "AN EVENING",
-      "type": "chapter"
-    },
     "chapter xii": {
       "heading": "CHAPTER XII",
-      "type": "chapter"
-    },
-    "a journey": {
-      "heading": "A JOURNEY",
       "type": "chapter"
     },
     "chapter xiii": {
       "heading": "CHAPTER XIII",
       "type": "chapter"
     },
-    "the open work stockings": {
-      "heading": "THE OPEN WORK STOCKINGS",
-      "type": "chapter"
-    },
     "chapter xiv": {
       "heading": "CHAPTER XIV",
-      "type": "chapter"
-    },
-    "the english scissors": {
-      "heading": "THE ENGLISH SCISSORS",
       "type": "chapter"
     },
     "chapter xv": {
       "heading": "CHAPTER XV",
       "type": "chapter"
     },
-    "the cock’s song": {
-      "heading": "THE COCK’S SONG",
-      "type": "chapter"
-    },
     "chapter xvi": {
       "heading": "CHAPTER XVI",
-      "type": "chapter"
-    },
-    "the day after": {
-      "heading": "THE DAY AFTER",
       "type": "chapter"
     },
     "chapter xvii": {
       "heading": "CHAPTER XVII",
       "type": "chapter"
     },
-    "the first deputy": {
-      "heading": "THE FIRST DEPUTY",
-      "type": "chapter"
-    },
     "chapter xviii": {
       "heading": "CHAPTER XVIII",
-      "type": "chapter"
-    },
-    "a king at verrières": {
-      "heading": "A KING AT VERRIÈRES",
       "type": "chapter"
     },
     "chapter xix": {
       "heading": "CHAPTER XIX",
       "type": "chapter"
     },
-    "thinking produces suffering": {
-      "heading": "THINKING PRODUCES SUFFERING",
-      "type": "chapter"
-    },
     "chapter xx": {
       "heading": "CHAPTER XX",
-      "type": "chapter"
-    },
-    "anonymous letters": {
-      "heading": "ANONYMOUS LETTERS",
       "type": "chapter"
     },
     "chapter xxi": {
       "heading": "CHAPTER XXI",
       "type": "chapter"
     },
-    "dialogue with a master": {
-      "heading": "DIALOGUE WITH A MASTER",
-      "type": "chapter"
-    },
     "chapter xxii": {
       "heading": "CHAPTER XXII",
-      "type": "chapter"
-    },
-    "manners of procedure in 1830": {
-      "heading": "MANNERS OF PROCEDURE IN 1830",
       "type": "chapter"
     },
     "chapter xxiii": {
       "heading": "CHAPTER XXIII",
       "type": "chapter"
     },
-    "sorrows of an official": {
-      "heading": "SORROWS OF AN OFFICIAL",
-      "type": "chapter"
-    },
     "chapter xxiv": {
       "heading": "CHAPTER XXIV",
-      "type": "chapter"
-    },
-    "a capital": {
-      "heading": "A CAPITAL",
       "type": "chapter"
     },
     "chapter xxv": {
       "heading": "CHAPTER XXV",
       "type": "chapter"
     },
-    "the seminary": {
-      "heading": "THE SEMINARY",
-      "type": "chapter"
-    },
     "chapter xxvi": {
       "heading": "CHAPTER XXVI",
-      "type": "chapter"
-    },
-    "the world, or what the rich lack": {
-      "heading": "THE WORLD, OR WHAT THE RICH LACK",
       "type": "chapter"
     },
     "chapter xxvii": {
       "heading": "CHAPTER XXVII",
       "type": "chapter"
     },
-    "first experience of life": {
-      "heading": "FIRST EXPERIENCE OF LIFE",
-      "type": "chapter"
-    },
     "chapter xxviii": {
       "heading": "CHAPTER XXVIII",
-      "type": "chapter"
-    },
-    "a procession": {
-      "heading": "A PROCESSION",
       "type": "chapter"
     },
     "chapter xxix": {
       "heading": "CHAPTER XXIX",
       "type": "chapter"
     },
-    "the first promotion": {
-      "heading": "THE FIRST PROMOTION",
-      "type": "chapter"
-    },
     "chapter xxx": {
       "heading": "CHAPTER XXX",
-      "type": "chapter"
-    },
-    "an ambitious man": {
-      "heading": "AN AMBITIOUS MAN",
       "type": "chapter"
     },
     "chapter xxxi": {
       "heading": "CHAPTER XXXI",
       "type": "chapter"
     },
-    "the pleasures of the country": {
-      "heading": "THE PLEASURES OF THE COUNTRY",
-      "type": "chapter"
-    },
     "chapter xxxii": {
       "heading": "CHAPTER XXXII",
-      "type": "chapter"
-    },
-    "entry into society": {
-      "heading": "ENTRY INTO SOCIETY",
       "type": "chapter"
     },
     "chapter xxxiii": {
       "heading": "CHAPTER XXXIII",
       "type": "chapter"
     },
-    "the first steps": {
-      "heading": "THE FIRST STEPS",
-      "type": "chapter"
-    },
     "chapter xxxiv": {
       "heading": "CHAPTER XXXIV",
-      "type": "chapter"
-    },
-    "the hôtel de la mole": {
-      "heading": "THE HÔTEL DE LA MOLE",
       "type": "chapter"
     },
     "chapter xxxv": {
       "heading": "CHAPTER XXXV",
       "type": "chapter"
     },
-    "sensibility and a great pious lady": {
-      "heading": "SENSIBILITY AND A GREAT PIOUS LADY",
-      "type": "chapter"
-    },
     "chapter xxxvi": {
       "heading": "CHAPTER XXXVI",
-      "type": "chapter"
-    },
-    "pronunciation": {
-      "heading": "PRONUNCIATION",
       "type": "chapter"
     },
     "chapter xxxvii": {
       "heading": "CHAPTER XXXVII",
       "type": "chapter"
     },
-    "an attack of gout": {
-      "heading": "AN ATTACK OF GOUT",
-      "type": "chapter"
-    },
     "chapter xxxviii": {
       "heading": "CHAPTER XXXVIII",
-      "type": "chapter"
-    },
-    "what is the decoration which confers distinction?": {
-      "heading": "WHAT IS THE DECORATION WHICH CONFERS DISTINCTION?",
       "type": "chapter"
     },
     "chapter xxxix": {
       "heading": "CHAPTER XXXIX",
       "type": "chapter"
     },
-    "the ball": {
-      "heading": "THE BALL",
-      "type": "chapter"
-    },
     "chapter xl": {
       "heading": "CHAPTER XL",
-      "type": "chapter"
-    },
-    "queen marguerite": {
-      "heading": "QUEEN MARGUERITE",
       "type": "chapter"
     },
     "chapter xli": {
       "heading": "CHAPTER XLI",
       "type": "chapter"
     },
-    "a young girl’s dominion": {
-      "heading": "A YOUNG GIRL’S DOMINION",
-      "type": "chapter"
-    },
     "chapter xlii": {
       "heading": "CHAPTER XLII",
-      "type": "chapter"
-    },
-    "is he a danton?": {
-      "heading": "IS HE A DANTON?",
       "type": "chapter"
     },
     "chapter xliii": {
       "heading": "CHAPTER XLIII",
       "type": "chapter"
     },
-    "a plot": {
-      "heading": "A PLOT",
-      "type": "chapter"
-    },
     "chapter xliv": {
       "heading": "CHAPTER XLIV",
-      "type": "chapter"
-    },
-    "a young girl’s thoughts": {
-      "heading": "A YOUNG GIRL’S THOUGHTS",
       "type": "chapter"
     },
     "chapter xlv": {
       "heading": "CHAPTER XLV",
       "type": "chapter"
     },
-    "is it a plot?": {
-      "heading": "IS IT A PLOT?",
-      "type": "chapter"
-    },
     "chapter xlvi": {
       "heading": "CHAPTER XLVI",
-      "type": "chapter"
-    },
-    "one o’clock in the morning": {
-      "heading": "ONE O’CLOCK IN THE MORNING",
       "type": "chapter"
     },
     "chapter xlvii": {
       "heading": "CHAPTER XLVII",
       "type": "chapter"
     },
-    "an old sword": {
-      "heading": "AN OLD SWORD",
-      "type": "chapter"
-    },
     "chapter xlviii": {
       "heading": "CHAPTER XLVIII",
-      "type": "chapter"
-    },
-    "cruel moments": {
-      "heading": "CRUEL MOMENTS",
       "type": "chapter"
     },
     "chapter xlix": {
       "heading": "CHAPTER XLIX",
       "type": "chapter"
     },
-    "the opera bouffe": {
-      "heading": "THE OPERA BOUFFE",
-      "type": "chapter"
-    },
     "chapter l": {
       "heading": "CHAPTER L",
-      "type": "chapter"
-    },
-    "the japanese vase": {
-      "heading": "THE JAPANESE VASE",
       "type": "chapter"
     },
     "chapter li": {
       "heading": "CHAPTER LI",
       "type": "chapter"
     },
-    "the secret note": {
-      "heading": "THE SECRET NOTE",
-      "type": "chapter"
-    },
     "chapter lii": {
       "heading": "CHAPTER LII",
-      "type": "chapter"
-    },
-    "the discussion": {
-      "heading": "THE DISCUSSION",
       "type": "chapter"
     },
     "chapter liii": {
       "heading": "CHAPTER LIII",
       "type": "chapter"
     },
-    "the clergy, the forests, liberty": {
-      "heading": "THE CLERGY, THE FORESTS, LIBERTY",
-      "type": "chapter"
-    },
     "chapter liv": {
       "heading": "CHAPTER LIV",
-      "type": "chapter"
-    },
-    "strasbourg": {
-      "heading": "STRASBOURG",
       "type": "chapter"
     },
     "chapter lv": {
       "heading": "CHAPTER LV",
       "type": "chapter"
     },
-    "the ministry of virtue": {
-      "heading": "THE MINISTRY OF VIRTUE",
-      "type": "chapter"
-    },
     "chapter lvi": {
       "heading": "CHAPTER LVI",
-      "type": "chapter"
-    },
-    "moral love": {
-      "heading": "MORAL LOVE",
       "type": "chapter"
     },
     "chapter lvii": {
       "heading": "CHAPTER LVII",
       "type": "chapter"
     },
-    "the finest places in the church": {
-      "heading": "THE FINEST PLACES IN THE CHURCH",
-      "type": "chapter"
-    },
     "chapter lviii": {
       "heading": "CHAPTER LVIII",
-      "type": "chapter"
-    },
-    "manon lescaut": {
-      "heading": "MANON LESCAUT",
       "type": "chapter"
     },
     "chapter lix": {
@@ -508,96 +275,48 @@
       "heading": "CHAPTER LX",
       "type": "chapter"
     },
-    "a box at the bouffes": {
-      "heading": "A BOX AT THE BOUFFES",
-      "type": "chapter"
-    },
     "chapter lxi": {
       "heading": "CHAPTER LXI",
-      "type": "chapter"
-    },
-    "frighten her": {
-      "heading": "FRIGHTEN HER",
       "type": "chapter"
     },
     "chapter lxii": {
       "heading": "CHAPTER LXII",
       "type": "chapter"
     },
-    "the tiger": {
-      "heading": "THE TIGER",
-      "type": "chapter"
-    },
     "chapter lxiii": {
       "heading": "CHAPTER LXIII",
-      "type": "chapter"
-    },
-    "the hell of weakness": {
-      "heading": "THE HELL OF WEAKNESS",
       "type": "chapter"
     },
     "chapter lxiv": {
       "heading": "CHAPTER LXIV",
       "type": "chapter"
     },
-    "a man of intellect": {
-      "heading": "A MAN OF INTELLECT",
-      "type": "chapter"
-    },
     "chapter lxv": {
       "heading": "CHAPTER LXV",
-      "type": "chapter"
-    },
-    "a storm": {
-      "heading": "A STORM",
       "type": "chapter"
     },
     "chapter lxvi": {
       "heading": "CHAPTER LXVI",
       "type": "chapter"
     },
-    "sad details": {
-      "heading": "SAD DETAILS",
-      "type": "chapter"
-    },
     "chapter lxvii": {
       "heading": "CHAPTER LXVII",
-      "type": "chapter"
-    },
-    "a turret": {
-      "heading": "A TURRET",
       "type": "chapter"
     },
     "chapter lxviii": {
       "heading": "CHAPTER LXVIII",
       "type": "chapter"
     },
-    "a powerful man": {
-      "heading": "A POWERFUL MAN",
-      "type": "chapter"
-    },
     "chapter lxix": {
       "heading": "CHAPTER LXIX",
-      "type": "chapter"
-    },
-    "the intrigue": {
-      "heading": "THE INTRIGUE",
       "type": "chapter"
     },
     "chapter lxx": {
       "heading": "CHAPTER LXX",
       "type": "chapter"
     },
-    "tranquility": {
-      "heading": "TRANQUILITY",
-      "type": "chapter"
-    },
     "chapter lxxi": {
       "heading": "CHAPTER LXXI",
-      "type": "chapter"
-    },
-    "the trial": {
-      "heading": "THE TRIAL",
       "type": "chapter"
     },
     "chapter lxxii": {
@@ -626,158 +345,80 @@
     "introduction-2.xhtml",
     "part-1.xhtml",
     "chapter-i.xhtml",
-    "small-town.xhtml",
     "chapter-ii.xhtml",
-    "mayor.xhtml",
     "chapter-iii.xhtml",
-    "poor-fund.xhtml",
     "chapter-iv.xhtml",
-    "father-son.xhtml",
     "chapter-v.xhtml",
-    "negotiation.xhtml",
     "chapter-vi.xhtml",
-    "ennui.xhtml",
     "chapter-vii.xhtml",
-    "elective-affinities.xhtml",
     "chapter-viii.xhtml",
-    "little-episodes.xhtml",
     "chapter-ix.xhtml",
-    "evening-country.xhtml",
     "chapter-x.xhtml",
-    "great-heart-small-fortune.xhtml",
     "chapter-xi.xhtml",
-    "evening.xhtml",
     "chapter-xii.xhtml",
-    "journey.xhtml",
     "chapter-xiii.xhtml",
-    "open-work-stockings.xhtml",
     "chapter-xiv.xhtml",
-    "english-scissors.xhtml",
     "chapter-xv.xhtml",
-    "cocks-song.xhtml",
     "chapter-xvi.xhtml",
-    "day-after.xhtml",
     "chapter-xvii.xhtml",
-    "first-deputy.xhtml",
     "chapter-xviii.xhtml",
-    "king-verrires.xhtml",
     "chapter-xix.xhtml",
-    "thinking-produces-suffering.xhtml",
     "chapter-xx.xhtml",
-    "anonymous-letters.xhtml",
     "chapter-xxi.xhtml",
-    "dialogue-master.xhtml",
     "chapter-xxii.xhtml",
-    "manners-procedure.xhtml",
     "chapter-xxiii.xhtml",
-    "sorrows-official.xhtml",
     "chapter-xxiv.xhtml",
-    "capital.xhtml",
     "chapter-xxv.xhtml",
-    "seminary.xhtml",
     "chapter-xxvi.xhtml",
-    "world-what-rich-lack.xhtml",
     "chapter-xxvii.xhtml",
-    "first-experience-life.xhtml",
     "chapter-xxviii.xhtml",
-    "procession.xhtml",
     "chapter-xxix.xhtml",
-    "first-promotion.xhtml",
     "chapter-xxx.xhtml",
-    "ambitious-man.xhtml",
     "chapter-xxxi.xhtml",
-    "pleasures-country.xhtml",
     "chapter-xxxii.xhtml",
-    "entry-into-society.xhtml",
     "chapter-xxxiii.xhtml",
-    "first-steps.xhtml",
     "chapter-xxxiv.xhtml",
-    "htel-de-la-mole.xhtml",
     "chapter-xxxv.xhtml",
-    "sensibility-great-pious-lady.xhtml",
     "chapter-xxxvi.xhtml",
-    "pronunciation.xhtml",
     "chapter-xxxvii.xhtml",
-    "attack-gout.xhtml",
     "chapter-xxxviii.xhtml",
-    "what-is-decoration-which-confers-distinc.xhtml",
     "chapter-xxxix.xhtml",
-    "ball.xhtml",
     "chapter-xl.xhtml",
-    "queen-marguerite.xhtml",
     "chapter-xli.xhtml",
-    "young-girls-dominion.xhtml",
     "chapter-xlii.xhtml",
-    "is-he-danton.xhtml",
     "chapter-xliii.xhtml",
-    "plot.xhtml",
     "chapter-xliv.xhtml",
-    "young-girls-thoughts.xhtml",
     "chapter-xlv.xhtml",
-    "is-it-plot.xhtml",
     "chapter-xlvi.xhtml",
-    "one-oclock-morning.xhtml",
     "chapter-xlvii.xhtml",
-    "old-sword.xhtml",
     "chapter-xlviii.xhtml",
-    "cruel-moments.xhtml",
     "chapter-xlix.xhtml",
-    "opera-bouffe.xhtml",
     "chapter-l.xhtml",
-    "japanese-vase.xhtml",
     "chapter-li.xhtml",
-    "secret-note.xhtml",
     "chapter-lii.xhtml",
-    "discussion.xhtml",
     "chapter-liii.xhtml",
-    "clergy-forests-liberty.xhtml",
     "chapter-liv.xhtml",
-    "strasbourg.xhtml",
     "chapter-lv.xhtml",
-    "ministry-virtue.xhtml",
     "chapter-lvi.xhtml",
-    "moral-love.xhtml",
     "chapter-lvii.xhtml",
-    "finest-places-church.xhtml",
     "chapter-lviii.xhtml",
-    "manon-lescaut.xhtml",
     "chapter-lix.xhtml",
-    "ennui-2.xhtml",
     "chapter-lx.xhtml",
-    "box-bouffes.xhtml",
     "chapter-lxi.xhtml",
-    "frighten-her.xhtml",
     "chapter-lxii.xhtml",
-    "tiger.xhtml",
     "chapter-lxiii.xhtml",
-    "hell-weakness.xhtml",
     "chapter-lxiv.xhtml",
-    "man-intellect.xhtml",
     "chapter-lxv.xhtml",
-    "storm.xhtml",
     "chapter-lxvi.xhtml",
-    "sad-details.xhtml",
     "chapter-lxvii.xhtml",
-    "turret.xhtml",
     "chapter-lxviii.xhtml",
-    "powerful-man.xhtml",
     "chapter-lxix.xhtml",
-    "intrigue.xhtml",
     "chapter-lxx.xhtml",
-    "tranquility.xhtml",
     "chapter-lxxi.xhtml",
-    "trial.xhtml",
     "chapter-lxxii.xhtml",
     "chapter-lxxiii.xhtml",
     "chapter-lxxiv.xhtml",
     "chapter-lxxv.xhtml",
     "conclusion.xhtml"
-  ],
-  "bios": {
-    "stendhal": {
-      "bio": "Stendhal (1783–1842) was a seminal French writer whose profound influence on the development of the modern novel remains unparalleled. Best known for his masterpieces The Red and the Black and The Charterhouse of Parma, he is celebrated as a pioneer of literary realism. His work is distinguished by an acute, clinical analysis of human psychology, a trait that earned him recognition as a first-rate psychologist long before the formal discipline was established.\n\nBeyond his fiction, Stendhal explored the complexities of human emotion in his treatise De l'amour, where he introduced the concept of \"crystallization\" to describe the transformative power of passionate love. Though his analytical approach to character—often referred to as \"Beylism\"—was ahead of its time, his legacy has only grown in the centuries since his death. Today, he is remembered as a visionary whose sharp observations of society and the inner life continue to resonate with readers worldwide.",
-      "wiki": "Stendhal",
-      "portrait_filename": "author-portrait.jpg"
-    }
-  }
+  ]
 }
