@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "index": 1,
+      "image_file": "cover-1.jpg",
+      "svg_file": "cover-1.svg",
+      "title": "StendhalRedandBlack03.jpg",
+      "artist": "Henri-Joseph Dubouchet",
+      "date": "1884",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:StendhalRedandBlack03.jpg",
+      "description": "Illustration of <i>The Red and the Black</i> (1830) by <a href=\"https://en.wikipedia.org/wiki/Stendhal\" class=\"extiw\" title=\"w:Stendhal\">Stendhal</a> (1783–1842)"
+    },
+    {
+      "index": 2,
+      "image_file": "cover-2.jpg",
+      "svg_file": "cover-2.svg",
+      "title": "Red rose with black background.jpg",
+      "artist": "Laitche",
+      "date": "2013-05-26 12:06:38",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red rose with black background.jpg",
+      "description": "Kardinal – <a href=\"https://en.wikipedia.org/wiki/en:Hybrid_tea_rose\" class=\"extiw\" title=\"w:en:Hybrid tea rose\">Hybrid tea rose</a>, Raised by R.Kordes, Germany. 1986(reg.)"
+    },
+    {
+      "index": 3,
+      "image_file": "cover-3.jpg",
+      "svg_file": "cover-3.svg",
+      "title": "Red squirrel (Sciurus vulgaris fuscoater) black variant Meidling 2.jpg",
+      "artist": "Charles J. Sharp",
+      "date": "2024-08-13 16:37:28",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red squirrel (Sciurus vulgaris fuscoater) black variant Meidling 2.jpg",
+      "description": "Red squirrel (<i>Sciurus vulgaris fuscoater</i>) black variant, Meidling Cemetery, Vienna, Austria"
+    },
+    {
+      "index": 4,
+      "image_file": "cover-4.jpg",
+      "svg_file": "cover-4.svg",
+      "title": "Kunert Beauty 7 tights in the colour candy and red lace shrug used as seductive pieces of lingerie on a black leather couch - landscape.jpg",
+      "artist": "Tobias ToMar Maier",
+      "date": "2020-02-02 11:20:08",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kunert Beauty 7 tights in the colour candy and red lace shrug used as seductive pieces of lingerie on a black leather couch - landscape.jpg",
+      "description": "By some standards, just the thought of wearing tights without additional knickers underneath is considered inappropriate or even of pornographic nature. Despite tights often being displayed as such on packages, mail order catalogues and online shops. And even being worn like this under a leotard by "
+    },
+    {
+      "index": 5,
+      "image_file": "cover-5.jpg",
+      "svg_file": "cover-5.svg",
+      "title": "Venice like a romantic painting (Explored) - Flickr - Franck Michel.jpg",
+      "artist": "Franck Michel from Antibes, France",
+      "date": "Taken on 5 October 2",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venice like a romantic painting (Explored) - Flickr - Franck Michel.jpg",
+      "description": "Venice, Italy, Oct. 202."
+    }
+  ]
+}

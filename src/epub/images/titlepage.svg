@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1400 2100">
+	<title>The titlepage for the Impression Editions edition of The Red and the Black. By Stendhal.</title>
+	<!-- White background -->
+	<rect fill="#ffffff" height="2100" width="1400" x="0" y="0"/>
+	<text fill="#222" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="bold" text-anchor="middle" x="700" y="900">The Red and the Black</text>
+	<text fill="#666" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-style="italic" text-anchor="middle" x="700" y="1100">Stendhal</text>
+	<text fill="#222" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="6" text-anchor="middle" x="700" y="1900">IMPRESSION EDITIONS</text>
+</svg>
