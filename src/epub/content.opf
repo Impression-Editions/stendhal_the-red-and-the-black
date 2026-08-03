@@ -43,7 +43,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/44747</dc:source>
 		<meta property="se:production-notes"/>
-		<meta property="se:word-count">193653</meta>
+		<meta property="se:word-count">193642</meta>
 		<meta property="se:reading-ease.flesch">71.14</meta>
 		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/Stendhal</meta>
 		<meta property="se:url.vcs.github">VCS_URL</meta>
@@ -105,8 +105,15 @@
 		<item href="css/proofreading.css" id="proofreading.css" media-type="text/css"/>
 		<item href="css/se-kobo.css" id="se-kobo.css" media-type="text/css"/>
 		<item href="css/se.css" id="se.css" media-type="text/css"/>
+		<item href="fonts/LeagueSpartan-Bold.woff2" id="LeagueSpartan-Bold.woff2" media-type="application/vnd.ms-opentype"/>
+		<item href="fonts/SortsMillGoudy-Italic.woff2" id="SortsMillGoudy-Italic.woff2" media-type="application/vnd.ms-opentype"/>
+		<item href="fonts/SortsMillGoudy-Regular.woff2" id="SortsMillGoudy-Regular.woff2" media-type="application/vnd.ms-opentype"/>
+		<item href="images/author-portrait.jpg" id="author-portrait.jpg" media-type="image/jpeg"/>
+		<item href="images/cover.source.jpg" id="cover.source.jpg" media-type="image/jpeg"/>
+		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
 		<item href="images/logo.svg" id="logo.svg" media-type="image/svg+xml"/>
 		<item href="images/titlepage.svg" id="titlepage.svg" media-type="image/svg+xml"/>
+		<item href="text/about-the-author.xhtml" id="about-the-author.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/ambitious-man.xhtml" id="ambitious-man.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/anonymous-letters.xhtml" id="anonymous-letters.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/attack-gout.xhtml" id="attack-gout.xhtml" media-type="application/xhtml+xml"/>
@@ -190,6 +197,7 @@
 		<item href="text/chapter-xxxviii.xhtml" id="chapter-xxxviii.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/clergy-forests-liberty.xhtml" id="clergy-forests-liberty.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/cocks-song.xhtml" id="cocks-song.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/colophon.xhtml" id="colophon.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/conclusion.xhtml" id="conclusion.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/cruel-moments.xhtml" id="cruel-moments.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/day-after.xhtml" id="day-after.xhtml" media-type="application/xhtml+xml"/>
@@ -263,168 +271,164 @@
 		<item href="text/young-girls-dominion.xhtml" id="young-girls-dominion.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/young-girls-thoughts.xhtml" id="young-girls-thoughts.xhtml" media-type="application/xhtml+xml"/>
 		<item href="toc.xhtml" id="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
-		<item href="text/about-the-author.xhtml" id="about-the-author.xhtml" media-type="application/xhtml+xml"/>
-		<item href="images/author-portrait.jpg" id="author-portrait.jpg" media-type="image/jpeg"/>
-		<item href="images/cover.svg" id="cover.svg" media-type="image/svg+xml" properties="cover-image"/>
-			<item href="fonts/SortsMillGoudy-Regular.woff2" id="SortsMillGoudy-Regular.woff2" media-type="font/woff2"/>
-		<item href="fonts/SortsMillGoudy-Italic.woff2" id="SortsMillGoudy-Italic.woff2" media-type="font/woff2"/>
-		<item href="fonts/LeagueSpartan-Bold.woff2" id="LeagueSpartan-Bold.woff2" media-type="font/woff2"/>
 	</manifest>
 	<spine>
 		<itemref idref="titlepage.xhtml"/>
 		<itemref idref="imprint.xhtml"/>
-		<itemref idref="halftitle.xhtml"/>
 		<itemref idref="introduction-2.xhtml"/>
-		<itemref idref="part-1.xhtml"/>
-		<itemref idref="chapter-i.xhtml"/>
-		<itemref idref="small-town.xhtml"/>
-		<itemref idref="chapter-ii.xhtml"/>
-		<itemref idref="mayor.xhtml"/>
-		<itemref idref="chapter-iii.xhtml"/>
-		<itemref idref="poor-fund.xhtml"/>
-		<itemref idref="chapter-iv.xhtml"/>
-		<itemref idref="father-son.xhtml"/>
-		<itemref idref="chapter-v.xhtml"/>
-		<itemref idref="negotiation.xhtml"/>
-		<itemref idref="chapter-vi.xhtml"/>
-		<itemref idref="ennui.xhtml"/>
-		<itemref idref="chapter-vii.xhtml"/>
-		<itemref idref="elective-affinities.xhtml"/>
-		<itemref idref="chapter-viii.xhtml"/>
-		<itemref idref="little-episodes.xhtml"/>
-		<itemref idref="chapter-ix.xhtml"/>
-		<itemref idref="evening-country.xhtml"/>
-		<itemref idref="chapter-x.xhtml"/>
-		<itemref idref="great-heart-small-fortune.xhtml"/>
-		<itemref idref="chapter-xi.xhtml"/>
-		<itemref idref="evening.xhtml"/>
-		<itemref idref="chapter-xii.xhtml"/>
-		<itemref idref="journey.xhtml"/>
-		<itemref idref="chapter-xiii.xhtml"/>
-		<itemref idref="open-work-stockings.xhtml"/>
-		<itemref idref="chapter-xiv.xhtml"/>
-		<itemref idref="english-scissors.xhtml"/>
-		<itemref idref="chapter-xv.xhtml"/>
-		<itemref idref="cocks-song.xhtml"/>
-		<itemref idref="chapter-xvi.xhtml"/>
-		<itemref idref="day-after.xhtml"/>
-		<itemref idref="chapter-xvii.xhtml"/>
-		<itemref idref="first-deputy.xhtml"/>
-		<itemref idref="chapter-xviii.xhtml"/>
-		<itemref idref="king-verrires.xhtml"/>
-		<itemref idref="chapter-xix.xhtml"/>
-		<itemref idref="thinking-produces-suffering.xhtml"/>
-		<itemref idref="chapter-xx.xhtml"/>
-		<itemref idref="anonymous-letters.xhtml"/>
-		<itemref idref="chapter-xxi.xhtml"/>
-		<itemref idref="dialogue-master.xhtml"/>
-		<itemref idref="chapter-xxii.xhtml"/>
-		<itemref idref="manners-procedure.xhtml"/>
-		<itemref idref="chapter-xxiii.xhtml"/>
-		<itemref idref="sorrows-official.xhtml"/>
-		<itemref idref="chapter-xxiv.xhtml"/>
-		<itemref idref="capital.xhtml"/>
-		<itemref idref="chapter-xxv.xhtml"/>
-		<itemref idref="seminary.xhtml"/>
-		<itemref idref="chapter-xxvi.xhtml"/>
-		<itemref idref="world-what-rich-lack.xhtml"/>
-		<itemref idref="chapter-xxvii.xhtml"/>
-		<itemref idref="first-experience-life.xhtml"/>
-		<itemref idref="chapter-xxviii.xhtml"/>
-		<itemref idref="procession.xhtml"/>
-		<itemref idref="chapter-xxix.xhtml"/>
-		<itemref idref="first-promotion.xhtml"/>
-		<itemref idref="chapter-xxx.xhtml"/>
+		<itemref idref="halftitle.xhtml"/>
 		<itemref idref="ambitious-man.xhtml"/>
-		<itemref idref="chapter-xxxi.xhtml"/>
-		<itemref idref="pleasures-country.xhtml"/>
-		<itemref idref="chapter-xxxii.xhtml"/>
-		<itemref idref="entry-into-society.xhtml"/>
-		<itemref idref="chapter-xxxiii.xhtml"/>
-		<itemref idref="first-steps.xhtml"/>
-		<itemref idref="chapter-xxxiv.xhtml"/>
-		<itemref idref="htel-de-la-mole.xhtml"/>
-		<itemref idref="chapter-xxxv.xhtml"/>
-		<itemref idref="sensibility-great-pious-lady.xhtml"/>
-		<itemref idref="chapter-xxxvi.xhtml"/>
-		<itemref idref="pronunciation.xhtml"/>
-		<itemref idref="chapter-xxxvii.xhtml"/>
+		<itemref idref="anonymous-letters.xhtml"/>
 		<itemref idref="attack-gout.xhtml"/>
-		<itemref idref="chapter-xxxviii.xhtml"/>
-		<itemref idref="what-is-decoration-which-confers-distinc.xhtml"/>
-		<itemref idref="chapter-xxxix.xhtml"/>
 		<itemref idref="ball.xhtml"/>
-		<itemref idref="chapter-xl.xhtml"/>
-		<itemref idref="queen-marguerite.xhtml"/>
-		<itemref idref="chapter-xli.xhtml"/>
-		<itemref idref="young-girls-dominion.xhtml"/>
-		<itemref idref="chapter-xlii.xhtml"/>
-		<itemref idref="is-he-danton.xhtml"/>
-		<itemref idref="chapter-xliii.xhtml"/>
-		<itemref idref="plot.xhtml"/>
-		<itemref idref="chapter-xliv.xhtml"/>
-		<itemref idref="young-girls-thoughts.xhtml"/>
-		<itemref idref="chapter-xlv.xhtml"/>
-		<itemref idref="is-it-plot.xhtml"/>
-		<itemref idref="chapter-xlvi.xhtml"/>
-		<itemref idref="one-oclock-morning.xhtml"/>
-		<itemref idref="chapter-xlvii.xhtml"/>
-		<itemref idref="old-sword.xhtml"/>
-		<itemref idref="chapter-xlviii.xhtml"/>
-		<itemref idref="cruel-moments.xhtml"/>
-		<itemref idref="chapter-xlix.xhtml"/>
-		<itemref idref="opera-bouffe.xhtml"/>
-		<itemref idref="chapter-l.xhtml"/>
-		<itemref idref="japanese-vase.xhtml"/>
-		<itemref idref="chapter-li.xhtml"/>
-		<itemref idref="secret-note.xhtml"/>
-		<itemref idref="chapter-lii.xhtml"/>
-		<itemref idref="discussion.xhtml"/>
-		<itemref idref="chapter-liii.xhtml"/>
-		<itemref idref="clergy-forests-liberty.xhtml"/>
-		<itemref idref="chapter-liv.xhtml"/>
-		<itemref idref="strasbourg.xhtml"/>
-		<itemref idref="chapter-lv.xhtml"/>
-		<itemref idref="ministry-virtue.xhtml"/>
-		<itemref idref="chapter-lvi.xhtml"/>
-		<itemref idref="moral-love.xhtml"/>
-		<itemref idref="chapter-lvii.xhtml"/>
-		<itemref idref="finest-places-church.xhtml"/>
-		<itemref idref="chapter-lviii.xhtml"/>
-		<itemref idref="manon-lescaut.xhtml"/>
-		<itemref idref="chapter-lix.xhtml"/>
-		<itemref idref="ennui-2.xhtml"/>
-		<itemref idref="chapter-lx.xhtml"/>
 		<itemref idref="box-bouffes.xhtml"/>
+		<itemref idref="capital.xhtml"/>
+		<itemref idref="chapter-i.xhtml"/>
+		<itemref idref="chapter-ii.xhtml"/>
+		<itemref idref="chapter-iii.xhtml"/>
+		<itemref idref="chapter-iv.xhtml"/>
+		<itemref idref="chapter-ix.xhtml"/>
+		<itemref idref="chapter-l.xhtml"/>
+		<itemref idref="chapter-li.xhtml"/>
+		<itemref idref="chapter-lii.xhtml"/>
+		<itemref idref="chapter-liii.xhtml"/>
+		<itemref idref="chapter-liv.xhtml"/>
+		<itemref idref="chapter-lix.xhtml"/>
+		<itemref idref="chapter-lv.xhtml"/>
+		<itemref idref="chapter-lvi.xhtml"/>
+		<itemref idref="chapter-lvii.xhtml"/>
+		<itemref idref="chapter-lviii.xhtml"/>
+		<itemref idref="chapter-lx.xhtml"/>
 		<itemref idref="chapter-lxi.xhtml"/>
-		<itemref idref="frighten-her.xhtml"/>
 		<itemref idref="chapter-lxii.xhtml"/>
-		<itemref idref="tiger.xhtml"/>
 		<itemref idref="chapter-lxiii.xhtml"/>
-		<itemref idref="hell-weakness.xhtml"/>
 		<itemref idref="chapter-lxiv.xhtml"/>
-		<itemref idref="man-intellect.xhtml"/>
-		<itemref idref="chapter-lxv.xhtml"/>
-		<itemref idref="storm.xhtml"/>
-		<itemref idref="chapter-lxvi.xhtml"/>
-		<itemref idref="sad-details.xhtml"/>
-		<itemref idref="chapter-lxvii.xhtml"/>
-		<itemref idref="turret.xhtml"/>
-		<itemref idref="chapter-lxviii.xhtml"/>
-		<itemref idref="powerful-man.xhtml"/>
 		<itemref idref="chapter-lxix.xhtml"/>
-		<itemref idref="intrigue.xhtml"/>
+		<itemref idref="chapter-lxv.xhtml"/>
+		<itemref idref="chapter-lxvi.xhtml"/>
+		<itemref idref="chapter-lxvii.xhtml"/>
+		<itemref idref="chapter-lxviii.xhtml"/>
 		<itemref idref="chapter-lxx.xhtml"/>
-		<itemref idref="tranquility.xhtml"/>
 		<itemref idref="chapter-lxxi.xhtml"/>
-		<itemref idref="trial.xhtml"/>
 		<itemref idref="chapter-lxxii.xhtml"/>
 		<itemref idref="chapter-lxxiii.xhtml"/>
 		<itemref idref="chapter-lxxiv.xhtml"/>
 		<itemref idref="chapter-lxxv.xhtml"/>
+		<itemref idref="chapter-v.xhtml"/>
+		<itemref idref="chapter-vi.xhtml"/>
+		<itemref idref="chapter-vii.xhtml"/>
+		<itemref idref="chapter-viii.xhtml"/>
+		<itemref idref="chapter-x.xhtml"/>
+		<itemref idref="chapter-xi.xhtml"/>
+		<itemref idref="chapter-xii.xhtml"/>
+		<itemref idref="chapter-xiii.xhtml"/>
+		<itemref idref="chapter-xiv.xhtml"/>
+		<itemref idref="chapter-xix.xhtml"/>
+		<itemref idref="chapter-xl.xhtml"/>
+		<itemref idref="chapter-xli.xhtml"/>
+		<itemref idref="chapter-xlii.xhtml"/>
+		<itemref idref="chapter-xliii.xhtml"/>
+		<itemref idref="chapter-xliv.xhtml"/>
+		<itemref idref="chapter-xlix.xhtml"/>
+		<itemref idref="chapter-xlv.xhtml"/>
+		<itemref idref="chapter-xlvi.xhtml"/>
+		<itemref idref="chapter-xlvii.xhtml"/>
+		<itemref idref="chapter-xlviii.xhtml"/>
+		<itemref idref="chapter-xv.xhtml"/>
+		<itemref idref="chapter-xvi.xhtml"/>
+		<itemref idref="chapter-xvii.xhtml"/>
+		<itemref idref="chapter-xviii.xhtml"/>
+		<itemref idref="chapter-xx.xhtml"/>
+		<itemref idref="chapter-xxi.xhtml"/>
+		<itemref idref="chapter-xxii.xhtml"/>
+		<itemref idref="chapter-xxiii.xhtml"/>
+		<itemref idref="chapter-xxiv.xhtml"/>
+		<itemref idref="chapter-xxix.xhtml"/>
+		<itemref idref="chapter-xxv.xhtml"/>
+		<itemref idref="chapter-xxvi.xhtml"/>
+		<itemref idref="chapter-xxvii.xhtml"/>
+		<itemref idref="chapter-xxviii.xhtml"/>
+		<itemref idref="chapter-xxx.xhtml"/>
+		<itemref idref="chapter-xxxi.xhtml"/>
+		<itemref idref="chapter-xxxii.xhtml"/>
+		<itemref idref="chapter-xxxiii.xhtml"/>
+		<itemref idref="chapter-xxxiv.xhtml"/>
+		<itemref idref="chapter-xxxix.xhtml"/>
+		<itemref idref="chapter-xxxv.xhtml"/>
+		<itemref idref="chapter-xxxvi.xhtml"/>
+		<itemref idref="chapter-xxxvii.xhtml"/>
+		<itemref idref="chapter-xxxviii.xhtml"/>
+		<itemref idref="clergy-forests-liberty.xhtml"/>
+		<itemref idref="cocks-song.xhtml"/>
+		<itemref idref="colophon.xhtml"/>
+		<itemref idref="cruel-moments.xhtml"/>
+		<itemref idref="day-after.xhtml"/>
+		<itemref idref="dialogue-master.xhtml"/>
+		<itemref idref="discussion.xhtml"/>
+		<itemref idref="elective-affinities.xhtml"/>
+		<itemref idref="english-scissors.xhtml"/>
+		<itemref idref="ennui-2.xhtml"/>
+		<itemref idref="ennui.xhtml"/>
+		<itemref idref="entry-into-society.xhtml"/>
+		<itemref idref="evening-country.xhtml"/>
+		<itemref idref="evening.xhtml"/>
+		<itemref idref="father-son.xhtml"/>
+		<itemref idref="finest-places-church.xhtml"/>
+		<itemref idref="first-deputy.xhtml"/>
+		<itemref idref="first-experience-life.xhtml"/>
+		<itemref idref="first-promotion.xhtml"/>
+		<itemref idref="first-steps.xhtml"/>
+		<itemref idref="frighten-her.xhtml"/>
+		<itemref idref="great-heart-small-fortune.xhtml"/>
+		<itemref idref="hell-weakness.xhtml"/>
+		<itemref idref="htel-de-la-mole.xhtml"/>
+		<itemref idref="intrigue.xhtml"/>
+		<itemref idref="is-he-danton.xhtml"/>
+		<itemref idref="is-it-plot.xhtml"/>
+		<itemref idref="japanese-vase.xhtml"/>
+		<itemref idref="journey.xhtml"/>
+		<itemref idref="king-verrires.xhtml"/>
+		<itemref idref="little-episodes.xhtml"/>
+		<itemref idref="man-intellect.xhtml"/>
+		<itemref idref="manners-procedure.xhtml"/>
+		<itemref idref="manon-lescaut.xhtml"/>
+		<itemref idref="mayor.xhtml"/>
+		<itemref idref="ministry-virtue.xhtml"/>
+		<itemref idref="moral-love.xhtml"/>
+		<itemref idref="negotiation.xhtml"/>
+		<itemref idref="old-sword.xhtml"/>
+		<itemref idref="one-oclock-morning.xhtml"/>
+		<itemref idref="open-work-stockings.xhtml"/>
+		<itemref idref="opera-bouffe.xhtml"/>
+		<itemref idref="part-1.xhtml"/>
+		<itemref idref="pleasures-country.xhtml"/>
+		<itemref idref="plot.xhtml"/>
+		<itemref idref="poor-fund.xhtml"/>
+		<itemref idref="powerful-man.xhtml"/>
+		<itemref idref="procession.xhtml"/>
+		<itemref idref="pronunciation.xhtml"/>
+		<itemref idref="queen-marguerite.xhtml"/>
+		<itemref idref="sad-details.xhtml"/>
+		<itemref idref="secret-note.xhtml"/>
+		<itemref idref="seminary.xhtml"/>
+		<itemref idref="sensibility-great-pious-lady.xhtml"/>
+		<itemref idref="small-town.xhtml"/>
+		<itemref idref="sorrows-official.xhtml"/>
+		<itemref idref="storm.xhtml"/>
+		<itemref idref="strasbourg.xhtml"/>
+		<itemref idref="thinking-produces-suffering.xhtml"/>
+		<itemref idref="tiger.xhtml"/>
+		<itemref idref="tranquility.xhtml"/>
+		<itemref idref="trial.xhtml"/>
+		<itemref idref="turret.xhtml"/>
+		<itemref idref="uncopyright.xhtml"/>
+		<itemref idref="what-is-decoration-which-confers-distinc.xhtml"/>
+		<itemref idref="world-what-rich-lack.xhtml"/>
+		<itemref idref="young-girls-dominion.xhtml"/>
+		<itemref idref="young-girls-thoughts.xhtml"/>
+		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="conclusion.xhtml"/>
 		<itemref idref="about-the-author.xhtml"/>
-		<itemref idref="endnotes.xhtml"/>
 		<itemref idref="permissions.xhtml"/>
-</spine>
+	</spine>
 </package>
