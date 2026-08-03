@@ -42,7 +42,7 @@
 		<meta id="long-description" property="se:long-description" refines="#description">The Red and the Black by &lt;a href="https://standardebooks.org/contributors/stendhal"&gt;Stendhal&lt;/a&gt;.</meta>
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/44747</dc:source>
-		<meta property="se:word-count">193261</meta>
+		<meta property="se:word-count">193328</meta>
 		<meta property="se:reading-ease.flesch">71.24</meta>
 		<meta property="se:url.encyclopedia.wikipedia">https://en.wikipedia.org/wiki/Stendhal</meta>
 		<meta property="se:url.vcs.github">VCS_URL</meta>

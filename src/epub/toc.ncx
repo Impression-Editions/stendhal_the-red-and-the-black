@@ -511,5 +511,11 @@
 			</navLabel>
 			<content src="text/permissions.xhtml"/>
 		</navPoint>
+		<navPoint id="navPoint-85" playOrder="85">
+			<navLabel>
+				<text>List of Illustrations</text>
+			</navLabel>
+			<content src="text/loi.xhtml"/>
+		</navPoint>
 	</navMap>
 </ncx>
